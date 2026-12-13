@@ -1,4 +1,4 @@
-#Sistem Membership dan Point laundry  
+# Sistem Membership dan Point laundry  
 
 Kelompok 12:  
 Galih Pratama (202343501308)  
